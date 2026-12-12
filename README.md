@@ -163,6 +163,7 @@
 | [3651-minimum-cost-path-with-teleportations](https://github.com/shreyansh-21/LeetCode/tree/master/3651-minimum-cost-path-with-teleportations) |
 | [3719-longest-balanced-subarray-i](https://github.com/shreyansh-21/LeetCode/tree/master/3719-longest-balanced-subarray-i) |
 | [3721-longest-balanced-subarray-ii](https://github.com/shreyansh-21/LeetCode/tree/master/3721-longest-balanced-subarray-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shreyansh-21/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3747-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/shreyansh-21/LeetCode/tree/master/3747-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 ## Math
 |  |
@@ -194,6 +195,7 @@
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/shreyansh-21/LeetCode/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
 | [3321-type-of-triangle](https://github.com/shreyansh-21/LeetCode/tree/master/3321-type-of-triangle) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shreyansh-21/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shreyansh-21/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -227,6 +229,7 @@
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/shreyansh-21/LeetCode/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3321-type-of-triangle](https://github.com/shreyansh-21/LeetCode/tree/master/3321-type-of-triangle) |
 | [3634-minimum-removals-to-balance-array](https://github.com/shreyansh-21/LeetCode/tree/master/3634-minimum-removals-to-balance-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shreyansh-21/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -383,6 +386,7 @@
 | [1975-maximum-matrix-sum](https://github.com/shreyansh-21/LeetCode/tree/master/1975-maximum-matrix-sum) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/shreyansh-21/LeetCode/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/shreyansh-21/LeetCode/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shreyansh-21/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
